@@ -1,0 +1,454 @@
+{
+  "general_sample_statistics": {
+    "N_total": 1574,
+    "axial_mean_deg": 86.04,
+    "ci_mean_iid": [
+      84.73,
+      87.31
+    ],
+    "ci_mean_clustered": [
+      82.49,
+      89.18
+    ],
+    "axial_median_deg": 88.79,
+    "R2_bar": 0.6012,
+    "Z2_stat": 568.9,
+    "p_value_rayleigh_str": "p < 0.001",
+    "circ_std_deg": 28.9,
+    "in_solstice_count": 1321,
+    "in_solstice_pct": 83.93
+  },
+  "subgroup_sensitivity_analysis": {
+    "general_osm_sample": {
+      "group_name": "Генеральная выборка OSM",
+      "N": 1574,
+      "axial_mean_deg": 86.04,
+      "ci_mean_iid": [
+        84.73,
+        87.31
+      ],
+      "axial_median_deg": 88.79,
+      "R2_bar": 0.6012,
+      "circ_std_deg": 28.9,
+      "solar_sector_coverage_pct": 83.93,
+      "N_feast": 773,
+      "rc_feast": 0.0082,
+      "ci_rc": [
+        -0.063,
+        0.0771
+      ],
+      "p_value_rc": 0.8202,
+      "mae_east": 19.95,
+      "mae_feast": 32.05,
+      "mean_error_diff": 12.09,
+      "ci_diff": [
+        10.53,
+        13.69
+      ],
+      "wilcoxon_stat": 231673.5,
+      "p_wilcoxon": 3.36114630719794e-40
+    },
+    "confirmed_orthodox_all": {
+      "group_name": "Семантическая выборка православных объектов (храмы + часовни)",
+      "N": 1300,
+      "axial_mean_deg": 86.51,
+      "ci_mean_iid": [
+        85.24,
+        87.81
+      ],
+      "axial_median_deg": 88.85,
+      "R2_bar": 0.6608,
+      "circ_std_deg": 26.08,
+      "solar_sector_coverage_pct": 88.0,
+      "N_feast": 762,
+      "rc_feast": 0.0023,
+      "ci_rc": [
+        -0.0734,
+        0.0724
+      ],
+      "p_value_rc": 0.9505,
+      "mae_east": 19.63,
+      "mae_feast": 31.9,
+      "mean_error_diff": 12.27,
+      "ci_diff": [
+        10.62,
+        13.84
+      ],
+      "wilcoxon_stat": 226010.0,
+      "p_wilcoxon": 1.7206500459611545e-40
+    },
+    "heuristic_orthodox_temples": {
+      "group_name": "Семантическая подвыборка православных храмов и соборов",
+      "N": 1280,
+      "axial_mean_deg": 86.61,
+      "ci_mean_iid": [
+        85.34,
+        87.87
+      ],
+      "axial_median_deg": 88.83,
+      "R2_bar": 0.6726,
+      "circ_std_deg": 25.52,
+      "solar_sector_coverage_pct": 88.67,
+      "N_feast": 751,
+      "rc_feast": 0.0021,
+      "ci_rc": [
+        -0.0701,
+        0.0772
+      ],
+      "p_value_rc": 0.954,
+      "mae_east": 19.38,
+      "mae_feast": 31.74,
+      "mean_error_diff": 12.36,
+      "ci_diff": [
+        10.67,
+        13.99
+      ],
+      "wilcoxon_stat": 220236.0,
+      "p_wilcoxon": 1.289074690872933e-40
+    },
+    "heuristic_feast_temples": {
+      "group_name": "Престольная семантическая подвыборка храмов",
+      "N": 751,
+      "axial_mean_deg": 84.78,
+      "ci_mean_iid": [
+        83.15,
+        86.39
+      ],
+      "axial_median_deg": 87.55,
+      "R2_bar": 0.6889,
+      "circ_std_deg": 24.73,
+      "solar_sector_coverage_pct": 90.81,
+      "N_feast": 751,
+      "rc_feast": 0.0021,
+      "ci_rc": [
+        -0.0701,
+        0.0772
+      ],
+      "p_value_rc": 0.954,
+      "mae_east": 19.38,
+      "mae_feast": 31.74,
+      "mean_error_diff": 12.36,
+      "ci_diff": [
+        10.67,
+        13.99
+      ],
+      "wilcoxon_stat": 220236.0,
+      "p_wilcoxon": 1.289074690872933e-40
+    },
+    "unverified_anonymous": {
+      "group_name": "Неустановленные анонимные полигоны OSM",
+      "N": 191,
+      "axial_mean_deg": 84.44,
+      "ci_mean_iid": [
+        79.19,
+        89.32
+      ],
+      "axial_median_deg": 88.04,
+      "R2_bar": 0.4697,
+      "circ_std_deg": 35.22,
+      "solar_sector_coverage_pct": 73.82,
+      "N_feast": 0,
+      "rc_feast": 0.0,
+      "ci_rc": [
+        0.0,
+        0.0
+      ],
+      "p_value_rc": 1.0,
+      "mae_east": 0.0,
+      "mae_feast": 0.0,
+      "mean_error_diff": 0.0,
+      "ci_diff": [
+        0.0,
+        0.0
+      ],
+      "wilcoxon_stat": 0.0,
+      "p_wilcoxon": 1.0
+    },
+    "excluded_non_orthodox_and_auxiliary": {
+      "group_name": "Инославные, нехристианские, колокольни и хоз. постройки",
+      "N": 83,
+      "axial_mean_deg": 34.19,
+      "ci_mean_iid": [
+        4.88,
+        172.18
+      ],
+      "axial_median_deg": 86.13,
+      "R2_bar": 0.1159,
+      "circ_std_deg": 59.48,
+      "solar_sector_coverage_pct": 43.37,
+      "N_feast": 11,
+      "rc_feast": -0.226,
+      "ci_rc": [
+        -0.883,
+        0.8157
+      ],
+      "p_value_rc": 0.4536,
+      "mae_east": 42.38,
+      "mae_feast": 42.08,
+      "mean_error_diff": -0.3,
+      "ci_diff": [
+        -10.1,
+        9.27
+      ],
+      "wilcoxon_stat": 34.0,
+      "p_wilcoxon": 0.48291015625
+    }
+  },
+  "feast_hypothesis_verification": {
+    "N_feast_total": 773,
+    "N_unambiguous": 429,
+    "N_polysemous": 344,
+    "scenario_A_all": {
+      "rc": 0.0082,
+      "ci_rc": [
+        -0.063,
+        0.0771
+      ],
+      "p_value": 0.8202
+    },
+    "scenario_B_unambiguous": {
+      "rc": -0.0327,
+      "ci_rc": [
+        -0.1256,
+        0.0622
+      ],
+      "p_value": 0.4985
+    },
+    "scenario_C_alternative": {
+      "rc": 0.0075,
+      "ci_rc": [
+        -0.0657,
+        0.0793
+      ],
+      "p_value": 0.8359,
+      "n_changed": 315
+    },
+    "error_analysis": {
+      "mae_east": 19.95,
+      "mae_feast": 32.05,
+      "mean_diff_d": 12.09,
+      "median_diff_d": 11.96,
+      "ci_diff_d": [
+        10.53,
+        13.69
+      ],
+      "wilcoxon_stat": 231673.5,
+      "wilcoxon_p": 3.36114630719794e-40,
+      "ttest_stat": 14.94,
+      "ttest_p": 1.598249707210647e-44
+    }
+  },
+  "monthly_breakdown": {
+    "month_01": {
+      "month_name": "Январь",
+      "count": 19,
+      "median_azimuth_deg": 77.7,
+      "IQR_deg": [
+        72.0,
+        88.8
+      ],
+      "solar_median_deg": 129.6,
+      "MAE_to_East_deg": 15.5,
+      "MAE_to_Feast_deg": 49.3
+    },
+    "month_02": {
+      "month_name": "Февраль",
+      "count": 13,
+      "median_azimuth_deg": 79.8,
+      "IQR_deg": [
+        69.0,
+        84.8
+      ],
+      "solar_median_deg": 114.9,
+      "MAE_to_East_deg": 20.6,
+      "MAE_to_Feast_deg": 38.4
+    },
+    "month_03": {
+      "month_name": "Март",
+      "count": 17,
+      "median_azimuth_deg": 96.4,
+      "IQR_deg": [
+        81.3,
+        108.0
+      ],
+      "solar_median_deg": 78.8,
+      "MAE_to_East_deg": 20.9,
+      "MAE_to_Feast_deg": 25.6
+    },
+    "month_04": {
+      "month_name": "Апрель",
+      "count": 49,
+      "median_azimuth_deg": 89.0,
+      "IQR_deg": [
+        83.0,
+        99.2
+      ],
+      "solar_median_deg": 67.8,
+      "MAE_to_East_deg": 18.4,
+      "MAE_to_Feast_deg": 30.9
+    },
+    "month_05": {
+      "month_name": "Май",
+      "count": 130,
+      "median_azimuth_deg": 86.5,
+      "IQR_deg": [
+        69.4,
+        95.6
+      ],
+      "solar_median_deg": 51.8,
+      "MAE_to_East_deg": 17.8,
+      "MAE_to_Feast_deg": 31.9
+    },
+    "month_06": {
+      "month_name": "Июнь",
+      "count": 52,
+      "median_azimuth_deg": 88.8,
+      "IQR_deg": [
+        73.1,
+        102.7
+      ],
+      "solar_median_deg": 44.2,
+      "MAE_to_East_deg": 23.2,
+      "MAE_to_Feast_deg": 42.8
+    },
+    "month_07": {
+      "month_name": "Июль",
+      "count": 77,
+      "median_azimuth_deg": 88.3,
+      "IQR_deg": [
+        68.8,
+        95.8
+      ],
+      "solar_median_deg": 51.1,
+      "MAE_to_East_deg": 19.3,
+      "MAE_to_Feast_deg": 33.7
+    },
+    "month_08": {
+      "month_name": "Август",
+      "count": 101,
+      "median_azimuth_deg": 86.7,
+      "IQR_deg": [
+        68.8,
+        103.7
+      ],
+      "solar_median_deg": 68.5,
+      "MAE_to_East_deg": 23.6,
+      "MAE_to_Feast_deg": 26.2
+    },
+    "month_09": {
+      "month_name": "Сентябрь",
+      "count": 113,
+      "median_azimuth_deg": 87.2,
+      "IQR_deg": [
+        72.4,
+        100.0
+      ],
+      "solar_median_deg": 88.4,
+      "MAE_to_East_deg": 20.2,
+      "MAE_to_Feast_deg": 20.5
+    },
+    "month_10": {
+      "month_name": "Октябрь",
+      "count": 77,
+      "median_azimuth_deg": 88.8,
+      "IQR_deg": [
+        71.7,
+        101.4
+      ],
+      "solar_median_deg": 101.1,
+      "MAE_to_East_deg": 20.2,
+      "MAE_to_Feast_deg": 25.7
+    },
+    "month_11": {
+      "month_name": "Ноябрь",
+      "count": 102,
+      "median_azimuth_deg": 87.2,
+      "IQR_deg": [
+        68.5,
+        99.7
+      ],
+      "solar_median_deg": 125.2,
+      "MAE_to_East_deg": 19.6,
+      "MAE_to_Feast_deg": 43.5
+    },
+    "month_12": {
+      "month_name": "Декабрь",
+      "count": 23,
+      "median_azimuth_deg": 89.6,
+      "IQR_deg": [
+        74.4,
+        93.7
+      ],
+      "solar_median_deg": 131.4,
+      "MAE_to_East_deg": 16.2,
+      "MAE_to_Feast_deg": 45.6
+    }
+  },
+  "sensitivity_analyses": {
+    "aspect_ratio_thresholds": {
+      "AR_gte_1.08": {
+        "threshold": 1.08,
+        "N": 1574,
+        "axial_mean_deg": 86.04,
+        "axial_median_deg": 88.79,
+        "R2_bar": 0.6012
+      },
+      "AR_gte_1.20": {
+        "threshold": 1.2,
+        "N": 1454,
+        "axial_mean_deg": 86.0,
+        "axial_median_deg": 88.73,
+        "R2_bar": 0.6324
+      },
+      "AR_gte_1.30": {
+        "threshold": 1.3,
+        "N": 1328,
+        "axial_mean_deg": 86.3,
+        "axial_median_deg": 88.76,
+        "R2_bar": 0.6484
+      },
+      "AR_gte_1.50": {
+        "threshold": 1.5,
+        "N": 1127,
+        "axial_mean_deg": 86.69,
+        "axial_median_deg": 88.71,
+        "R2_bar": 0.6682
+      }
+    },
+    "historical_epochs": {
+      "epoch_1200": {
+        "rc": 0.0103,
+        "p_value": 0.7755,
+        "median_shift_deg": 1.19
+      },
+      "epoch_1500": {
+        "rc": 0.0082,
+        "p_value": 0.8202,
+        "median_shift_deg": 0.0
+      },
+      "epoch_1900": {
+        "rc": 0.0053,
+        "p_value": 0.8819,
+        "median_shift_deg": 1.56
+      }
+    }
+  },
+  "regional_analysis": {
+    "W_stat": 143.24,
+    "df": 12,
+    "p_value_mww": 1.3275226650274707e-24
+  },
+  "projection_distortion_simulation": {
+    "mean_error_deg": 0.0186,
+    "max_error_deg": 0.0601,
+    "p95_error_deg": 0.0497
+  },
+  "dynamic_ground_truth_validation": {
+    "N_val": 100,
+    "mae_deg": 0.64,
+    "median_deg": 0.45,
+    "max_deg": 3.4,
+    "concordant_pct_2_5deg": 97.0,
+    "concordant_count": 97
+  }
+}
